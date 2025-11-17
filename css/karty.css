@@ -1,0 +1,107 @@
+.absolutne, .dynamic, .uniwersal, .relatywne, .container, .grid, .degrees, .time, .frequency, .resolution{
+    display: grid;
+    grid-template-areas:
+        "gora1 gora2 gora3"
+        "srodek1 srodek2 srodek3"
+        "dol1 dol2 dol3";
+    gap: 5vh;
+}
+
+
+
+
+
+.karta{
+    height: 50vh;
+    width: 50vh;
+    background-color: rgb(58, 58, 58);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    gap: 5vh;
+    z-index: 0;
+    padding: 2vh 2vh;
+    text-align: center;
+}
+
+.karta::after{
+    position: absolute;
+    visibility: visible;
+    opacity: 1;
+    height: 50vh;
+    width: 50vh;
+    background-color: rgb(58, 58, 58);
+    border-radius: 20px;
+    content: "";
+    z-index: 1;
+    transition: visibility 0.5s ease, opacity 0.5s ease;
+}
+
+.karta:hover::after{
+    visibility: hidden;
+    opacity: 0;
+}
+
+.karta:hover .jednostka{
+    position: static;
+    animation-name: myAnimation2;
+    animation-duration: 0.5s;
+}
+
+.jednostka{
+    position: absolute;
+}
+
+.karta .jednostka{
+    z-index: 2;
+}
+
+
+
+
+
+#kartaA1, #kartaB1, #kartaD1, #kartaE1, #kartaG1, #kartaH1, #kartaI1, #kartaJ1{
+    grid-area: gora1;
+}
+#kartaA2, #kartaB2, #kartaC1, #kartaD2, #kartaE2, #kartaF1, #kartaG2, #kartaH2, #kartaI2, #kartaJ2{
+    grid-area: gora2;
+}
+#kartaA3, #kartaB3, #kartaD3, #kartaE3, #kartaG3, #kartaJ3{
+    grid-area: gora3;
+}
+#kartaA4, #kartaB4, #kartaD4{
+    grid-area: srodek1;
+}
+#kartaA5, #kartaB5, #kartaD5, #kartaG4{
+    grid-area: srodek2;
+}
+#kartaA6, #kartaB6, #kartaD6{
+    grid-area: srodek3;
+}
+#kartaB7{
+    grid-area: dol1;
+}
+#kartaA7, #kartaB8{
+    grid-area: dol2;
+}
+
+
+
+
+
+
+
+
+@keyframes myAnimation2 {
+    0%   {opacity: 0;}
+    10%  {opacity: 0.10;}
+    20%  {opacity: 0.20;}
+    30%  {opacity: 0.30;}
+    40%  {opacity: 0.40;}
+    50%  {opacity: 0.50;}
+    60%  {opacity: 0.70;}
+    90%  {opacity: 0.90;}
+    100% {opacity: 1;}
+}

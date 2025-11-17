@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jednostki w CSS">
+    <meta name="keywords" content="HTML, CSS">
+    <meta name="author" content="Igor Kutrzeba">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/arkusz-meyera.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pas.css">
+    <link rel="stylesheet" href="css/karty.css">
+    <script src="js.js"></script>
+
+    <title>Jednostki</title>
+</head>
+<body>
+    <h1>Jednostki w CSS</h1>
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+        <div class="blok _5"></div>
+        <div class="blok _6"></div>
+        <div class="blok _7"></div>
+    </div>
+    <h2>Absolutne wielkości</h2>
+    <div class="absolutne">
+        <div class="karta" id="kartaA1">
+            <div class="jednostka">cm</div>
+            <p>Centymetr</p>
+            <p>Jednostka metryczna</p>
+        </div>
+        <div class="karta" id="kartaA2">
+            <div class="jednostka">mm</div>
+            <p>Milimetr</p>
+            <p>Jednostka metryczna</p>
+        </div>
+        <div class="karta" id="kartaA3">
+            <div class="jednostka">in</div>
+            <p>Cal</p>
+            <p>Jednostka imperialna</p>
+        </div>
+        <div class="karta" id="kartaA4">
+            <div class="jednostka">px*</div>
+            <p>Pixel</p>
+            <p>Podstawowa jednostka ekranu</p>
+        </div>
+        <div class="karta" id="kartaA5">
+            <div class="jednostka">pt</div>
+            <p>Punkt</p>
+            <p>Punkt typograficzny</p>
+        </div>
+        <div class="karta" id="kartaA6">
+            <div class="jednostka">pc</div>
+            <p>Pika</p>
+            <p>Jednostka typograficzna</p>
+        </div>
+        <div class="karta" id="kartaA7">
+            <div class="jednostka">Q</div>
+            <p>Ćwierćmilimetr</p>
+            <p>Jednostka metryczna</p>
+        </div>
+        
+    </div>
+
+    <P>*Piksele (px) są względne względem urządzenia wyświetlającego. Dla urządzeń o niskiej rozdzielczości (dpi), 1px odpowiada jednemu pikselowi (kropce) ekranu. Dla drukarek i ekranów o wysokiej rozdzielczości 1px oznacza wiele pikseli urządzenia.</P>
+
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+    </div>
+
+    <h2>Relatywne wielkości</h2>
+
+    <div class="relatywne">
+        <div class="karta" id="kartaB1">
+            <div class="jednostka">em</div>
+            <p>em</p>
+            <p>Względem rozmiaru czcionki elementu. Dla font-size względem rodzica, dla innych właściwości względem samego elementu</p>
+        </div>
+        <div class="karta" id="kartaB2">
+            <div class="jednostka">rem</div>
+            <p>root em</p>
+            <p>Zawsze względem rozmiaru czcionki elementu root (&lt;html&gt;). Bardziej przewidywalne niż em</p>
+        </div>
+        <div class="karta" id="kartaB3">
+            <div class="jednostka">ex</div>
+            <p>height of x</p>
+            <p>Względem wysokości litery 'x' w bieżącej czcionce (rzadko używane)</p>
+        </div>
+        <div class="karta" id="kartaB4">
+            <div class="jednostka">ch</div>
+            <p>character</p>
+            <p>Względem szerokości znaku '0' (zero). Przydatne dla wyrównania tekstu monospace</p>
+        </div>
+        <div class="karta" id="kartaB5">
+            <div class="jednostka">vw</div>
+            <p>viewport width</p>
+            <p>1% szerokości widocznego okna</p>
+        </div>
+        <div class="karta" id="kartaB6">
+            <div class="jednostka">vh</div>
+            <p>viewport height</p>
+            <p>1% wysokości widocznego okna</p>
+        </div>
+        <div class="karta" id="kartaB7">
+            <div class="jednostka">vmin</div>
+            <p>viewport minimum</p>
+            <p>1% mniejszego wymiaru (szerokość lub wysokość)</p>
+        </div>
+         <div class="karta" id="kartaB8">
+            <div class="jednostka">vmax</div>
+            <p>viewport maximum</p>
+            <p>1% większego wymiaru (szerokość lub wysokość)</p>
+        </div>
+        
+    </div>
+
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+    </div>
+
+    <h2>Uniwersalne</h2>
+    <div class="uniwersal">
+         <div class="karta" id="kartaC1">
+            <div class="jednostka">%</div>
+            <p>Percent</p>
+            <p>Zawsze względem elementu rodzica. Np. width: 50% to 50% szerokości rodzica</p>
+        </div>
+        
+    </div>
+
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+    </div>
+
+    <h2>Dynamiczne (nowe)</h2>
+    <div class="dynamic">
+        <div class="karta" id="kartaD1">
+            <div class="jednostka">svw, svh</div>
+            <p>Small Viewport</p>
+            <p>1% najmniejszej możliwej szerokości/wysokości viewport</p>
+        </div>
+        <div class="karta" id="kartaD2">
+            <div class="jednostka">lwv, lvh</div>
+            <p>Large Viewport</p>
+            <p>1% największej możliwej szerokości/wysokości viewport</p>
+        </div>
+        <div class="karta" id="kartaD3">
+            <div class="jednostka">dvw, dvh</div>
+            <p>Dynamic Viewport</p>
+            <p>	1% aktualnej szerokości/wysokości viewport (zmienia się z interfejsem przeglądarki, np. mobilny pasek URL)</p>
+        </div>
+        <div class="karta" id="kartaD4">
+            <div class="jednostka">svmin, svmax</div>
+            <p>Small Viewport Min/Max</p>
+            <p>Najmniejszy/największy wymiar small viewport</p>
+        </div>
+        <div class="karta" id="kartaD5">
+            <div class="jednostka">lvmin, lvmax</div>
+            <p>Large Viewport Min/Max</p>
+            <p>Najmniejszy/największy wymiar large viewport</p>
+        </div>
+        <div class="karta" id="kartaD6">
+            <div class="jednostka">dvmin, dvmax</div>
+            <p>Dynamic Viewport Min/Max</p>
+            <p>Najmniejszy/największy wymiar dynamic viewport</p>
+        </div>
+    </div>
+
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+    </div>
+
+    <h2>Container Query</h2>
+    <div class="container">
+        <div class="karta" id="kartaE1">
+            <div class="jednostka">cqw, cqh</div>
+            <p>Container Query Width/Height</p>
+            <p>1% szerokości/wysokości kontenera</p>
+        </div>
+        <div class="karta" id="kartaE2">
+            <div class="jednostka">cqi, cqb</div>
+            <p>Container Query Inline/Block</p>
+            <p>1% rozmiaru kontenera zapytania w kierunku inline/block</p>
+        </div>
+        <div class="karta" id="kartaE3">
+            <div class="jednostka">cqmin, cqmax</div>
+            <p>Container Query Min/Max</p>
+            <p>1% mniejszego/większego wymiaru kontenera</p>
+        </div>
+    </div>
+
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+    </div>
+
+
+    <h2>Grid-Frakcyjne</h2>
+    <div class="Grid">
+        <div class="karta" id="kartaF1">
+            <div class="jednostka">fr</div>
+            <p>Fractional Unit</p>
+            <p>Dzieli dostępną przestrzeń w CSS Grid. Np. grid-template-columns: 1fr 2fr tworzy dwie kolumny, gdzie druga ma dwa razy większą szerokość</p>
+        </div>
+    </div>
+
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+    </div>
+
+
+    <h2>Kątowe</h2>
+    <div class="degrees">
+        <div class="karta" id="kartaG1">
+            <div class="jednostka">deg</div>
+            <p>Degree</p>
+            <p>Stopnie</p>
+        </div>
+        <div class="karta" id="kartaG2">
+            <div class="jednostka">rad</div>
+            <p>Radian</p>
+            <p>Miara kąta w radianach (naturalna w matematyce)</p>
+        </div>
+        <div class="karta" id="kartaG3">
+            <div class="jednostka">grad</div>
+            <p>Gradian</p>
+            <p>Miara kąta w gradianach (w geodezji)</p>
+        </div>
+        <div class="karta" id="kartaG4">
+            <div class="jednostka">turn</div>
+            <p>Turn</p>
+            <p>Pełny obrót (360 stopni)</p>
+        </div>
+    </div>
+
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+    </div>
+
+
+    <h2>Czasu</h2>
+    <div class="time">
+        <div class="karta" id="kartaH1">
+            <div class="jednostka">s</div>
+            <p>Second</p>
+            <p>Sekunda</p>
+        </div>
+        <div class="karta" id="kartaH2">
+            <div class="jednostka">ms</div>
+            <p>Millisecond</p>
+            <p>Millisekunda</p>
+        </div>
+    </div>
+
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+    </div>
+
+
+    <h2>Częstotliwości</h2>
+    <div class="frequency">
+        <div class="karta" id="kartaI1">
+            <div class="jednostka">Hz</div>
+            <p>Hertz</p>
+            <p>Herc</p>
+        </div>
+        <div class="karta" id="kartaI2">
+            <div class="jednostka">kHz</div>
+            <p>Kilohertz</p>
+            <p>Kiloherc</p>
+        </div>
+    </div>
+
+    <div class="pas">
+        <div class="blok _1"></div>
+        <div class="blok _2"></div>
+        <div class="blok _3"></div>
+        <div class="blok _4"></div>
+    </div>
+
+    <h2>Rozdzielczości</h2>
+    <div class="resolution">
+        <div class="karta" id="kartaJ1">
+            <div class="jednostka">dpi</div>
+            <p>Dots Per Inch</p>
+            <p>Liczba punktów na cal</p>
+        </div>
+        <div class="karta" id="kartaJ2">
+            <div class="jednostka">dpcm</div>
+            <p>Dots Per Centimeter</p>
+            <p>Liczba punktów na centymetr</p>
+        </div>
+        <div class="karta" id="kartaJ3">
+            <div class="jednostka">dppx</div>
+            <p>Dots Per Pixel</p>
+            <p>Liczba punktów na piksel</p>
+        </div>
+    </div>
+
+
+
+
+
+
+    <h3>Made by Igor Kutrzeba</h3>
+</body>
+</html>
